@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Light Clothing - Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" th:href="@{/home.css}">
+
+</head>
+
+<body>
+
+<aside class="sidebar">
+
+    <div class="logo">
+        Light Clothing
+    </div>
+
+    <ul>
+        <li><a href="#"><i class="fa-solid fa-house"></i>Dashboard</a></li>
+        <li><a href="#"><i class="fa-solid fa-shirt"></i>Productos</a></li>
+        <li><a href="#"><i class="fa-solid fa-scissors"></i>Producción</a></li>
+        <li><a href="#"><i class="fa-solid fa-boxes-stacked"></i>Stock</a></li>
+        <li><a href="#"><i class="fa-solid fa-cash-register"></i>Ventas</a></li>
+        <li><a href="#"><i class="fa-solid fa-users"></i>Clientes</a></li>
+        <li><a href="#"><i class="fa-solid fa-truck"></i>Proveedores</a></li>
+        <li><a href="#"><i class="fa-solid fa-chart-line"></i>Reportes</a></li>
+        <li><a href="#"><i class="fa-solid fa-gear"></i>Configuración</a></li>
+    </ul>
+
+</aside>
+
+<main>
+    <div class="top">
+        <div>
+            <h1>Dashboard</h1>
+            <p style="color:#999;margin-top:5px;">
+                Resumen general del negocio
+            </p>
+        </div>
+        <div>
+            <button type="submit" class="bottom-logout">Cerrar sesion</button>
+        </div>
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+            <span>Ventas del Mes</span>
+            <h2>$1.250.000</h2>
+            <p>▲ +18%</p>
+        </div>
+
+        <div class="card">
+            <span>Stock Total</span>
+            <h2>1.248</h2>
+            <p>Prendas</p>
+        </div>
+
+        <div class="card">
+            <span>Producción</span>
+            <h2>52</h2>
+            <p>En proceso</p>
+        </div>
+
+        <div class="card">
+            <span>Ganancia</span>
+            <h2>$540.000</h2>
+            <p>Este mes</p>
+        </div>
+
+    </div>
+
+    <div class="grid">
+
+        <div class="panel">
+            <h2>Últimas ventas</h2>
+            <table>
+                <tr>
+                    <th>Cliente</th>
+                    <th>Producto</th>
+                    <th>Cantidad</th>
+                    <th>Total</th>
+                    <th></th>
+                </tr>
+
+                <tr>
+                    <td>María</td>
+                    <td>Vestido Sofía</td>
+                    <td>2</td>
+                    <td>$78.000</td>
+                    <td><span class="badge">Pagado</span></td>
+                </tr>
+
+                <tr>
+                    <td>Camila</td>
+                    <td>Blusa Emma</td>
+                    <td>1</td>
+                    <td>$24.000</td>
+                    <td><span class="badge">Pagado</span></td>
+                </tr>
+
+                <tr>
+                    <td>Valentina</td>
+                    <td>Top Luna</td>
+                    <td>3</td>
+                    <td>$72.000</td>
+                    <td><span class="badge">Pagado</span></td>
+                </tr>
+
+            </table>
+
+        </div>
+
+        <div class="panel">
+
+            <h2>Stock crítico</h2>
+
+            <div class="stock">
+
+                <div>
+                    <b>Vestido Sofía - M</b>
+
+                    <div class="progress">
+                        <div style="width:20%"></div>
+                    </div>
+
+                </div>
+                <div>4</div>
+
+            </div>
+
+            <div class="stock">
+
+                <div>
+                    <b>Top Luna - L</b>
+
+                    <div class="progress">
+                        <div style="width:35%"></div>
+                    </div>
+                </div>
+
+                <div>7</div>
+
+            </div>
+
+            <div class="stock">
+                <div>
+                    <b>Blusa Emma - XL</b>
+                    <div class="progress">
+                        <div style="width:10%"></div>
+                    </div>
+                </div>
+
+                <div>2</div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="bottom">
+
+        <div class="small-card">
+            <h3>Producción de hoy</h3>
+
+            <ul class="info">
+
+                <li>✂️ 12 cortes realizados</li>
+                <li>🧵 48 prendas confeccionadas</li>
+                <li>📦 36 prendas listas para stock</li>
+                <li>🚚 8 pedidos enviados</li>
+
+            </ul>
+
+        </div>
+
+        <div class="small-card">
+
+            <h3>Costos</h3>
+
+            <ul class="info">
+
+                <li>Tela: $150.000</li>
+                <li>Confección: $96.000</li>
+                <li>Packaging: $18.000</li>
+                <li>Etiquetas: $12.000</li>
+                <li>Otros: $9.500</li>
+
+            </ul>
+        </div>
+    </div>
+</main>
+</body>
+</html>

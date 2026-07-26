@@ -10,6 +10,5 @@ import org.springframework.transaction.annotation.Transactional;
 @Transactional
 public class ServiceProductoImpl implements ServiceProducto {
 
-    @Autowired
     private RepositoryProducto productoRepository;
 }

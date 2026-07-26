@@ -1,0 +1,272 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Inter,sans-serif;
+
+}
+
+body{
+
+    background:#1f1f1f;
+
+    height:100vh;
+
+}
+
+.container{
+
+    display:grid;
+
+    grid-template-columns:65% 35%;
+
+    height:100vh;
+
+}
+
+/*================= IZQUIERDA =================*/
+
+.left{
+
+    background:#262626;
+
+    color:white;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:space-between;
+
+    padding:50px 70px;
+
+    position:relative;
+
+}
+
+.logo{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+    color:#d7b892;
+
+}
+
+.logo i{
+
+    font-size:30px;
+
+}
+
+.logo h2{
+
+    font-size:30px;
+
+}
+
+.content{
+
+    width:70%;
+
+}
+
+.content h1{
+
+    font-size:60px;
+
+    line-height:1.1;
+
+    margin-bottom:25px;
+
+}
+
+.content p{
+
+    color:#cfcfcf;
+
+    font-size:18px;
+
+    line-height:1.7;
+
+}
+
+.illustration{
+
+    margin-top:70px;
+
+    width:220px;
+
+    height:220px;
+
+    border-radius:50%;
+
+    background:#d7b89220;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.illustration i{
+
+    font-size:90px;
+
+    color:#d7b892;
+
+}
+
+.features{
+
+    display:flex;
+
+    gap:40px;
+
+    color:#d5d5d5;
+
+}
+
+.features i{
+
+    color:#d7b892;
+
+    margin-right:8px;
+
+}
+
+/*================= DERECHA =================*/
+
+.right{
+
+    background:#f7f4ef;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+}
+
+.login-box{
+
+    width:370px;
+
+}
+
+.login-box h2{
+
+    font-size:42px;
+
+    color:#222;
+
+}
+
+.login-box span{
+
+    display:block;
+
+    margin-top:10px;
+
+    margin-bottom:40px;
+
+    color:#777;
+
+}
+
+.input-group{
+
+    display:flex;
+
+    flex-direction:column;
+
+    margin-bottom:22px;
+
+}
+
+.input-group label{
+
+    margin-bottom:10px;
+
+    font-weight:600;
+
+}
+
+.input-group input{
+
+    height:50px;
+
+    border:1px solid #ddd;
+
+    border-radius:10px;
+
+    padding:15px;
+
+    font-size:15px;
+
+    outline:none;
+
+}
+
+.input-group input:focus{
+
+    border-color:#d7b892;
+
+}
+
+.options{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    margin:20px 0 35px;
+
+    font-size:14px;
+
+}
+
+.options a{
+
+    color:#a58358;
+
+    text-decoration:none;
+
+}
+
+button{
+
+    width:100%;
+
+    height:52px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#d7b892;
+
+    color:white;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.2s;
+
+}
+
+button:hover{
+
+    background:#c49f73;
+
+}
